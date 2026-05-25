@@ -53,7 +53,7 @@ body{
 
 .logo{
 
-  color:#360a5c;
+  color:#660db4;
 
   font-size:clamp(24px,3vw,40px);
 
@@ -82,7 +82,7 @@ nav a{
 
 nav a:hover{
 
-  color:#360a5c;
+  color:#660db4;
 }
 
 /* HERO */
@@ -146,7 +146,7 @@ nav a:hover{
 
   margin-top:30px;
 
-  color:#360a5c;
+  color:#660db4;
 
   letter-spacing:6px;
 
@@ -233,7 +233,7 @@ nav a:hover{
 
 .card h3{
 
-  color:#360a5c;
+  color:#660db4;
 
   font-size:clamp(32px,4vw,52px);
 
@@ -304,7 +304,7 @@ nav a:hover{
 
   font-size:clamp(38px,5vw,58px);
 
-  color:#360a5c;
+  color:#660db4;
 
   font-family:'Space Grotesk',sans-serif;
 }
@@ -390,7 +390,7 @@ nav a:hover{
 
 .timeline-content h4{
 
-  color:#360a5c;
+  color:#660db4;
 
   font-size:clamp(28px,4vw,40px);
 
@@ -475,7 +475,7 @@ nav a:hover{
 
   margin-bottom:20px;
 
-  color:#360a5c;
+  color:#660db4;
 }
 
 .project-card p{
@@ -546,7 +546,7 @@ nav a:hover{
 }
 
 ::-webkit-scrollbar-thumb{
-  background:#360a5c;
+  background:#660db4;
   border-radius:20px;
 }
 
